@@ -1,0 +1,10 @@
+services:
+  onos:
+    container_name: onos
+    image: onosproject/onos:latest
+    ports:
+      - 8181:8181
+      - 8101:8101
+      - 5005:5005
+      - 830:830
+      - 6653:6653
